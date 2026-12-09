@@ -133,6 +133,8 @@ proxy-groups:
   proxies:
   - '[bin] 🌐 ZZ [HY2] 01'
   - '[bin-vless] 🌐 ZZ [VLESS] 01'
+  - '[bin-家宽vless] 🇺🇸 US [VLESS] 01'
+  - '[bin-家宽HY2] 🇺🇸 US [HY2] 01'
 - name: 📹 YouTube
   type: select
   proxies:
